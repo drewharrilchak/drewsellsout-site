@@ -275,6 +275,21 @@ nav.main-nav a.active {
   border-bottom-color: var(--bevel-light);
 }
 
+.button-grid-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .button-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.watch-clips .text-yellow {
+  margin-bottom: 12px;
+}
+
 .btn:active {
   border-top-color: var(--bevel-light);
   border-left-color: var(--bevel-light);
